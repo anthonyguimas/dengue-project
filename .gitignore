@@ -1,0 +1,9 @@
+.env
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.db
+chroma_db/
+dengue_cases.csv
